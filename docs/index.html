@@ -1,0 +1,1665 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      txWallet — les cartes, les bons et les courses du foyer, dans une seule
+      poche
+    </title>
+    <meta
+      name="description"
+      content="txWallet réunit les cartes de fidélité, les bons d'achat, la liste de courses et les envies d'un foyer de deux personnes. Codes prêts à scanner en caisse, import de captures sur le téléphone, synchro en direct et mode hors-ligne. Gratuit, pour Android."
+    />
+    <meta
+      name="theme-color"
+      content="#f6efe4"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#1a1612"
+      media="(prefers-color-scheme: dark)"
+    />
+    <meta name="color-scheme" content="light dark" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="txWallet" />
+    <meta
+      property="og:title"
+      content="txWallet — le portefeuille partagé du foyer"
+    />
+    <meta
+      property="og:description"
+      content="Cartes de fidélité, bons d'achat, courses et envies, partagés à deux. Prêt à scanner en caisse, même sans réseau. Gratuit, pour Android."
+    />
+    <link
+      rel="canonical"
+      href="https://txreplay.github.io/txwallet-releases/"
+    />
+    <meta
+      property="og:url"
+      content="https://txreplay.github.io/txwallet-releases/"
+    />
+    <meta
+      property="og:image"
+      content="https://txreplay.github.io/txwallet-releases/img/og.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Logo txWallet et l'écran Cartes de l'app"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="fonts/bricolage-grotesque.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/inter.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/style.css?v=1" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+
+    <header class="top">
+      <nav class="nav wrap" aria-label="Navigation principale">
+        <a class="brand" href="#" aria-label="txWallet, retour en haut">
+          <img src="img/logo.svg" alt="" width="30" height="30" />
+          <span>txWallet</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#fonctionnement">Fonctionnement</a></li>
+          <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+          <li><a href="#captures">Écrans</a></li>
+          <li><a href="#nouveautes">Nouveautés</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-small" href="#telecharger">Télécharger</a>
+      </nav>
+    </header>
+
+    <main id="contenu">
+      <!-- ================= HERO ================= -->
+      <section class="hero wrap">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">
+            <span class="dots" aria-hidden="true"
+              ><i class="v"></i><i class="m"></i
+            ></span>
+            Android · gratuit · à deux ·
+            <span data-latest="version">v1.2.0</span>
+          </p>
+          <h1 class="reveal">
+            Les cartes du foyer,<br /><em>dans une seule poche.</em>
+          </h1>
+          <p class="lead reveal">
+            Cartes de fidélité, bons d'achat, liste de courses et envies&nbsp;:
+            txWallet les partage entre les deux membres du foyer. En caisse, le
+            code s'affiche <strong>en grand, luminosité à fond</strong>, même
+            sans réseau. Le solde des bons se tient tout seul.
+          </p>
+          <div class="hero-cta reveal">
+            <a class="btn" href="#telecharger">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+              >
+                <path
+                  d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              Télécharger l'APK
+            </a>
+            <a class="btn btn-ghost" href="#installer">Comment l'installer</a>
+          </div>
+          <p class="hero-meta reveal">
+            Android 7.0+ · <span data-latest="size">36 Mo</span> · connexion
+            avec un compte Google
+          </p>
+        </div>
+
+        <div class="hero-visual reveal">
+          <figure
+            class="phone phone-hero"
+            aria-label="Maquette de l'écran Cartes de txWallet"
+          >
+            <div class="screen" aria-hidden="true">
+              <div class="s-status">
+                <span>18:02</span
+                ><span class="s-sys"><i></i><i></i><b></b></span>
+              </div>
+              <div class="s-body">
+                <p class="s-overline">Notre foyer</p>
+                <p class="s-h1">Cartes</p>
+                <div class="s-search">
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="m20 20-3.5-3.5" /></svg
+                  >Rechercher une carte
+                </div>
+                <div class="s-chips">
+                  <span class="s-chip is-on">Toutes les cartes</span>
+                  <span class="s-chip s-chip-lead"
+                    ><b class="s-badge v">V</b>Valentin</span
+                  >
+                  <span class="s-chip s-chip-lead"
+                    ><b class="s-badge m">M</b>Marine</span
+                  >
+                </div>
+                <p class="s-h2">
+                  <svg viewBox="0 0 24 24" class="s-star">
+                    <path
+                      d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                    /></svg
+                  >Favoris
+                </p>
+                <div class="s-grid">
+                  <div class="s-tile">
+                    <span class="s-logo t3">D</span
+                    ><span class="s-name">Décathlon</span
+                    ><span class="s-holders"
+                      ><b class="s-badge v">V</b
+                      ><b class="s-badge m">M</b></span
+                    >
+                  </div>
+                  <div class="s-tile">
+                    <span class="s-logo t2">F</span
+                    ><span class="s-name">Fnac</span
+                    ><span class="s-holders"><b class="s-badge m">M</b></span
+                    ><span class="s-pill">2 bons · 87,60 €</span>
+                  </div>
+                  <div class="s-tile">
+                    <span class="s-logo t1">I</span
+                    ><span class="s-name">IKEA</span
+                    ><span class="s-holders"><b class="s-badge v">V</b></span>
+                  </div>
+                </div>
+                <p class="s-h2">Toutes</p>
+                <div class="s-grid">
+                  <div class="s-tile">
+                    <span class="s-logo t5">S</span
+                    ><span class="s-name">Sephora</span
+                    ><span class="s-holders"><b class="s-badge m">M</b></span
+                    ><span class="s-pill is-soon">1 bon · 15,00 €</span>
+                  </div>
+                  <div class="s-tile">
+                    <span class="s-logo t6">E</span
+                    ><span class="s-name">E.Leclerc</span
+                    ><span class="s-holders"
+                      ><b class="s-badge v">V</b
+                      ><b class="s-badge m">M</b></span
+                    >
+                  </div>
+                  <div class="s-tile">
+                    <span class="s-logo t4">C</span
+                    ><span class="s-name">Cultura</span
+                    ><span class="s-holders"><b class="s-badge v">V</b></span
+                    ><span class="s-pill">1 bon · 20,00 €</span>
+                  </div>
+                  <div class="s-tile">
+                    <span class="s-logo t1">P</span
+                    ><span class="s-name">Picard</span
+                    ><span class="s-holders"><b class="s-badge m">M</b></span>
+                  </div>
+                  <div class="s-tile">
+                    <span class="s-logo t3">B</span
+                    ><span class="s-name">Boulanger</span
+                    ><span class="s-holders"><b class="s-badge v">V</b></span>
+                  </div>
+                  <div class="s-tile">
+                    <span class="s-logo t2">I</span
+                    ><span class="s-name">Intersport</span
+                    ><span class="s-holders"><b class="s-badge v">V</b></span>
+                  </div>
+                </div>
+              </div>
+              <div class="s-nav">
+                <span
+                  ><svg viewBox="0 0 24 24">
+                    <path
+                      d="M3 4h2.2l2.1 10.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6.1"
+                    />
+                    <circle cx="9.5" cy="19.5" r="1.3" />
+                    <circle cx="17" cy="19.5" r="1.3" /></svg
+                  >Courses</span
+                >
+                <span
+                  ><svg viewBox="0 0 24 24">
+                    <rect x="3.5" y="8" width="17" height="4" rx="1" />
+                    <path
+                      d="M5 12v8h14v-8M12 8v12M12 8c-1.5-3.5-5.5-3.5-5.5-1S10 8 12 8zM12 8c1.5-3.5 5.5-3.5 5.5-1S14 8 12 8z"
+                    /></svg
+                  >Achats</span
+                >
+                <b class="s-fab"
+                  ><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" /></svg
+                ></b>
+                <span class="is-on"
+                  ><svg viewBox="0 0 24 24">
+                    <path
+                      d="M4 10h16l-1.2-5H5.2zM5 10v9h14v-9M10 19v-5h4v5"
+                    /></svg
+                  >Cartes</span
+                >
+                <span
+                  ><svg viewBox="0 0 24 24">
+                    <circle cx="9" cy="8" r="3.2" />
+                    <path d="M3.5 19c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8" />
+                    <circle cx="17" cy="9" r="2.6" />
+                    <path d="M16 14.4c2.3.1 4 1.6 4.5 4.6" /></svg
+                  >Foyer</span
+                >
+              </div>
+            </div>
+          </figure>
+
+          <!-- Le bon d'achat du hero : un vrai calcul de solde, à essayer. -->
+          <div
+            class="voucher"
+            aria-labelledby="voucher-title"
+            data-voucher
+            data-initial="5000"
+          >
+            <div class="voucher-top">
+              <span class="voucher-logo">F</span>
+              <div>
+                <p class="voucher-title" id="voucher-title">Bon Fnac</p>
+                <p class="voucher-sub">50,00 € · expire le 31/03/2027</p>
+              </div>
+              <span class="voucher-status" data-status>Actif</span>
+            </div>
+            <div class="voucher-balance">
+              <p class="voucher-label">Solde</p>
+              <output class="voucher-amount" aria-live="polite" data-balance
+                >50,00 €</output
+              >
+              <div class="voucher-bar" aria-hidden="true"><i data-bar></i></div>
+            </div>
+            <ul
+              class="voucher-history"
+              data-history
+              aria-label="Historique des utilisations"
+            ></ul>
+            <div
+              class="voucher-actions"
+              role="group"
+              aria-label="Noter une utilisation"
+            >
+              <button type="button" data-use="1240" data-who="v">
+                <b class="s-badge v">V</b>12,40 €
+              </button>
+              <button type="button" data-use="2000" data-who="m">
+                <b class="s-badge m">M</b>20,00 €
+              </button>
+              <button type="button" data-use="all" data-who="m">
+                Tout utiliser
+              </button>
+              <button type="button" class="voucher-reset" data-reset hidden>
+                Recommencer
+              </button>
+            </div>
+            <p class="voucher-hint">
+              Note une utilisation&nbsp;: le solde se recalcule, comme dans
+              l'app.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CHIFFRES ================= -->
+      <section class="stats wrap" aria-label="En bref">
+        <dl>
+          <div>
+            <dt>enseignes reconnues à l'import</dt>
+            <dd>64</dd>
+          </div>
+          <div>
+            <dt>produits prêts pour les courses</dt>
+            <dd>276</dd>
+          </div>
+          <div>
+            <dt>formats de code affichés</dt>
+            <dd>9</dd>
+          </div>
+          <div>
+            <dt>capture envoyée pour l'analyse</dt>
+            <dd>0</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- ================= FONCTIONNEMENT ================= -->
+      <section class="section wrap" id="fonctionnement">
+        <header class="section-head">
+          <p class="kicker">01 — Fonctionnement</p>
+          <h2>Ranger une fois, sortir en caisse.</h2>
+        </header>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-n">01</span>
+            <h3>Importe</h3>
+            <p>
+              Sélectionne d'un coup les captures de tes cartes et de tes bons,
+              ou scanne la carte en plastique. Le téléphone lit les codes et le
+              texte, reconnaît l'enseigne, le montant, le PIN et la date. Tu
+              relis, tu valides.
+            </p>
+          </li>
+          <li class="step reveal">
+            <span class="step-n">02</span>
+            <h3>Partage</h3>
+            <p>
+              Invite l'autre membre du foyer avec un code. Chacun garde sa
+              couleur et son initiale&nbsp;; ce que l'un ajoute apparaît
+              aussitôt chez l'autre&nbsp;: cartes, bons, courses, envies.
+            </p>
+          </li>
+          <li class="step reveal">
+            <span class="step-n">03</span>
+            <h3>Présente</h3>
+            <p>
+              À la caisse, la carte s'ouvre dans son format d'origine, en plein
+              écran, luminosité au maximum, écran maintenu allumé. Pour un bon,
+              tu notes ce que tu as dépensé&nbsp;: le solde suit.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ================= FONCTIONNALITÉS ================= -->
+      <section class="section wrap" id="fonctionnalites">
+        <header class="section-head">
+          <p class="kicker">02 — Fonctionnalités</p>
+          <h2>Tout ce qui traîne dans un portefeuille, et un peu plus.</h2>
+        </header>
+
+        <div class="feature-groups">
+          <article class="fgroup reveal">
+            <h3 class="fgroup-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <rect x="2.5" y="5" width="19" height="14" rx="2.5" />
+                <path d="M2.5 10h19" /></svg
+              >Cartes de fidélité
+            </h3>
+            <ul>
+              <li>
+                <strong>Au format d'origine.</strong> EAN-13, QR, Code 128,
+                PDF417, Aztec… neuf formats, ou le numéro en grand avec un
+                bouton copier.
+              </li>
+              <li>
+                <strong>Une carte par personne.</strong> Décathlon de Valentin
+                en bleu, celle de Marine en rose&nbsp;: un onglet chacun, le
+                tien ouvert d'abord.
+              </li>
+              <li>
+                <strong>Retrouvée en trois lettres.</strong> «&nbsp;decat&nbsp;»
+                trouve Décathlon, sans se soucier des accents. Favoris en haut,
+                tri et filtres par titulaire.
+              </li>
+              <li>
+                <strong>Raccourci vers l'enseigne.</strong> L'app du magasin si
+                elle est installée, son site sinon.
+              </li>
+              <li>
+                <strong>Points et photo de secours.</strong> Le solde de points
+                noté à la main, une photo recto verso au cas où.
+              </li>
+            </ul>
+          </article>
+
+          <article class="fgroup reveal">
+            <h3 class="fgroup-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path
+                  d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"
+                />
+                <path d="M13 6v12" stroke-dasharray="2 2" /></svg
+              >Bons d'achat
+            </h3>
+            <ul>
+              <li>
+                <strong>Un solde qui se tient.</strong> Chaque utilisation est
+                notée (qui, quand, combien)&nbsp;; le reste est calculé,
+                «&nbsp;Tout utiliser&nbsp;» le solde.
+              </li>
+              <li>
+                <strong>Ou depuis le ticket.</strong> Saisis le solde restant
+                imprimé par la caisse&nbsp;: l'app en déduit la dépense.
+              </li>
+              <li>
+                <strong>Statut clair.</strong> Actif, Épuisé, Expiré, et un
+                badge «&nbsp;Expire bientôt&nbsp;» à sept jours de l'échéance.
+              </li>
+              <li>
+                <strong>PIN discret.</strong> Masqué par défaut, révélé
+                30&nbsp;secondes d'un appui, copiable comme le numéro.
+              </li>
+              <li>
+                <strong>Économie visible.</strong> Un bon de 50&nbsp;€ payé
+                46&nbsp;€&nbsp;? L'app affiche les 4&nbsp;€ gagnés.
+              </li>
+            </ul>
+          </article>
+
+          <article class="fgroup reveal">
+            <h3 class="fgroup-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path
+                  d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"
+                />
+                <path d="M7 12h10" /></svg
+              >Import
+            </h3>
+            <ul>
+              <li>
+                <strong>Vingt-cinq captures d'un coup.</strong> Depuis la
+                galerie, ou partagées depuis Google Photos.
+              </li>
+              <li>
+                <strong>Lu sur le téléphone.</strong> Codes et texte analysés
+                sur l'appareil&nbsp;: aucune capture n'est envoyée.
+              </li>
+              <li>
+                <strong>Pré-rempli.</strong> L'enseigne parmi 64 connues,
+                «&nbsp;50,00&nbsp;€&nbsp;», «&nbsp;PIN&nbsp;: 4821&nbsp;»,
+                «&nbsp;valable jusqu'au…&nbsp;».
+              </li>
+              <li>
+                <strong>Rien sans ton accord.</strong> Une file de revue avant
+                d'enregistrer, les doublons écartés d'office.
+              </li>
+              <li>
+                <strong>Scan en série.</strong> La caméra repère le code en
+                direct, puis «&nbsp;Scanner la suivante&nbsp;».
+              </li>
+            </ul>
+          </article>
+
+          <article class="fgroup reveal">
+            <h3 class="fgroup-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path
+                  d="M3 4h2.2l2.1 10.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6.1"
+                />
+                <circle cx="9.5" cy="19.5" r="1.3" />
+                <circle cx="17" cy="19.5" r="1.3" /></svg
+              >Courses
+            </h3>
+            <ul>
+              <li>
+                <strong>Une liste, deux téléphones.</strong> Marine ajoute le
+                lait, Valentin le voit au rayon.
+              </li>
+              <li>
+                <strong>Rangée par rayon.</strong> 276 produits du quotidien et
+                quinze rayons&nbsp;; l'ordre s'apprend magasin par magasin.
+              </li>
+              <li>
+                <strong>Vite ajouté.</strong> Suggestions de ce qui revient
+                souvent, scan du code-barres, dictée, ou texte partagé depuis
+                une autre app.
+              </li>
+              <li>
+                <strong>Le détail qui compte.</strong> Quantité (×2, ×3, ×6),
+                «&nbsp;Lactel bio 1&nbsp;L&nbsp;» resservi la fois suivante,
+                badge Urgent.
+              </li>
+              <li>
+                <strong>Le caddie, puis terminé.</strong> Ce qui est rayé attend
+                dans «&nbsp;Dans le caddie&nbsp;» jusqu'à «&nbsp;Terminer les
+                courses&nbsp;».
+              </li>
+            </ul>
+          </article>
+
+          <article class="fgroup reveal">
+            <h3 class="fgroup-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <rect x="3.5" y="8" width="17" height="4" rx="1" />
+                <path
+                  d="M5 12v8h14v-8M12 8v12M12 8c-1.5-3.5-5.5-3.5-5.5-1S10 8 12 8zM12 8c1.5-3.5 5.5-3.5 5.5-1S14 8 12 8z"
+                /></svg
+              >Achats
+            </h3>
+            <ul>
+              <li>
+                <strong>Idées, puis à acheter.</strong> Tout ce qui n'est pas
+                des courses&nbsp;: un casque de vélo, une lampe, un cadeau.
+              </li>
+              <li>
+                <strong>Pour qui, pour quand.</strong> Un membre, le foyer ou un
+                nom libre, une date limite, un prix, un ou plusieurs magasins.
+              </li>
+              <li>
+                <strong>Surprise gardée.</strong> Un article «&nbsp;Privé&nbsp;»
+                n'est visible que de celui qui l'a créé.
+              </li>
+              <li>
+                <strong>Un lien suffit.</strong> Partage une page produit vers
+                txWallet&nbsp;: nom et lien sont pré-remplis.
+              </li>
+            </ul>
+          </article>
+
+          <article class="fgroup reveal">
+            <h3 class="fgroup-title">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <circle cx="9" cy="8" r="3.2" />
+                <path d="M3.5 19c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8" />
+                <circle cx="17" cy="9" r="2.6" />
+                <path d="M16 14.4c2.3.1 4 1.6 4.5 4.6" /></svg
+              >Foyer &amp; hors-ligne
+            </h3>
+            <ul>
+              <li>
+                <strong>À deux.</strong> Un code d'invitation valable 48&nbsp;h,
+                une couleur et une initiale par membre.
+              </li>
+              <li>
+                <strong>Synchro en direct.</strong> Les changements de l'autre
+                arrivent sans rafraîchir.
+              </li>
+              <li>
+                <strong>Sans réseau, quand même.</strong> Tout s'affiche depuis
+                le téléphone&nbsp;; ce que tu notes part au retour du réseau,
+                dans l'ordre.
+              </li>
+              <li>
+                <strong>Ton écran d'accueil.</strong> Courses ou Cartes à
+                l'ouverture, réglé par téléphone. Thème clair ou sombre, comme
+                le téléphone.
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- La liste de courses partagée, à cocher. -->
+        <div class="shop-demo reveal" data-shop>
+          <div class="shop-copy">
+            <p class="kicker">La liste partagée</p>
+            <h3>Coche un produit&nbsp;: il file dans le caddie.</h3>
+            <p>
+              Chaque ligne porte l'initiale de qui l'a ajoutée. Une fois au bout
+              de la liste, «&nbsp;Terminer les courses&nbsp;» garde la trace du
+              passage et vide ce qui a été acheté.
+            </p>
+            <p class="shop-store">
+              <span class="s-chip is-on">Je suis à… E.Leclerc</span>
+            </p>
+          </div>
+          <div class="shop-list">
+            <p class="shop-aisle">
+              <span aria-hidden="true">🧀</span> Crèmerie
+            </p>
+            <ul>
+              <li>
+                <label
+                  ><input type="checkbox" /><span
+                    class="box"
+                    aria-hidden="true"
+                  ></span
+                  ><span class="emoji" aria-hidden="true">🥛</span
+                  ><span class="txt"
+                    ><b>Lait demi-écrémé</b
+                    ><small>6 · Lactel bio 1 L</small></span
+                  ><b class="s-badge m" title="Ajouté par Marine">M</b></label
+                >
+              </li>
+              <li>
+                <label
+                  ><input type="checkbox" /><span
+                    class="box"
+                    aria-hidden="true"
+                  ></span
+                  ><span class="emoji" aria-hidden="true">🥚</span
+                  ><span class="txt"><b>Œufs</b><small>12</small></span
+                  ><span class="urgent">Urgent</span
+                  ><b class="s-badge v" title="Ajouté par Valentin">V</b></label
+                >
+              </li>
+            </ul>
+            <p class="shop-aisle">
+              <span aria-hidden="true">🥦</span> Fruits et légumes
+            </p>
+            <ul>
+              <li>
+                <label
+                  ><input type="checkbox" /><span
+                    class="box"
+                    aria-hidden="true"
+                  ></span
+                  ><span class="emoji" aria-hidden="true">🍌</span
+                  ><span class="txt"><b>Bananes</b></span
+                  ><b class="s-badge v" title="Ajouté par Valentin">V</b></label
+                >
+              </li>
+              <li>
+                <label
+                  ><input type="checkbox" /><span
+                    class="box"
+                    aria-hidden="true"
+                  ></span
+                  ><span class="emoji" aria-hidden="true">🥕</span
+                  ><span class="txt"><b>Carottes</b><small>1 kg</small></span
+                  ><b class="s-badge m" title="Ajouté par Marine">M</b></label
+                >
+              </li>
+            </ul>
+            <p class="shop-aisle">
+              <span aria-hidden="true">🥖</span> Boulangerie
+            </p>
+            <ul>
+              <li>
+                <label
+                  ><input type="checkbox" /><span
+                    class="box"
+                    aria-hidden="true"
+                  ></span
+                  ><span class="emoji" aria-hidden="true">🥖</span
+                  ><span class="txt"><b>Baguette</b><small>×2</small></span
+                  ><b class="s-badge m" title="Ajouté par Marine">M</b></label
+                >
+              </li>
+            </ul>
+            <p class="shop-cart" aria-live="polite" data-cart>
+              Rien dans le caddie pour l'instant.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CAPTURES ================= -->
+      <section class="section" id="captures">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="kicker">03 — Écrans</p>
+            <h2>À quoi ça ressemble.</h2>
+            <p class="section-sub">
+              Écrans redessinés d'après la version
+              <span data-latest="version">v1.2.0</span>, avec des données
+              inventées&nbsp;: aucun vrai numéro de carte. Touche un écran pour
+              l'agrandir.
+            </p>
+          </header>
+        </div>
+        <div
+          class="gallery"
+          tabindex="0"
+          aria-label="Galerie d'écrans, défilement horizontal"
+        >
+          <!-- Carte en caisse -->
+          <figure class="shot">
+            <button
+              class="phone"
+              type="button"
+              data-zoom
+              aria-label="Agrandir l'écran Carte"
+            >
+              <span class="screen">
+                <span class="s-status"
+                  ><span>18:02</span
+                  ><span class="s-sys"><i></i><i></i><b></b></span
+                ></span>
+                <span class="s-body">
+                  <span class="s-top"
+                    ><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></svg
+                    ><span class="s-logo sm t3">D</span
+                    ><span class="s-title"
+                      >Décathlon<small>Sport</small></span
+                    ></span
+                  >
+                  <span class="s-tabs"
+                    ><span class="is-on v"
+                      ><b class="s-badge v">V</b>Valentin</span
+                    ><span><b class="s-badge m">M</b>Marine</span></span
+                  >
+                  <span class="s-code">
+                    <span class="s-band v">Carte de Valentin</span>
+                    <img
+                      src="img/ean13.svg"
+                      alt=""
+                      class="s-barcode"
+                      width="190"
+                      height="126"
+                    />
+                    <span class="s-num">2 098765 432103</span>
+                  </span>
+                  <span class="s-row"
+                    ><span class="s-k">Points</span
+                    ><span>1 250 pts · il y a 3 j</span></span
+                  >
+                  <span class="s-btn"
+                    >Ouvrir l'app Décathlon<svg viewBox="0 0 24 24">
+                      <path d="M14 4h6v6M20 4 11 13" /></svg
+                  ></span>
+                  <span class="s-h2">Bons actifs</span>
+                  <span class="s-empty">Aucun bon utilisable.</span>
+                </span>
+              </span>
+            </button>
+            <figcaption>
+              <b>En caisse</b> Format d'origine, luminosité à fond.
+            </figcaption>
+          </figure>
+
+          <!-- Bon d'achat -->
+          <figure class="shot">
+            <button
+              class="phone"
+              type="button"
+              data-zoom
+              aria-label="Agrandir l'écran Bon d'achat"
+            >
+              <span class="screen">
+                <span class="s-status"
+                  ><span>18:02</span
+                  ><span class="s-sys"><i></i><i></i><b></b></span
+                ></span>
+                <span class="s-body">
+                  <span class="s-top"
+                    ><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></svg
+                    ><span class="s-title"
+                      >Bon d’achat<small
+                        >Fnac · <i class="s-holder m">Marine</i></small
+                      ></span
+                    ></span
+                  >
+                  <span class="s-code">
+                    <img
+                      src="img/qr-voucher.svg"
+                      alt=""
+                      class="s-qr"
+                      width="100"
+                      height="100"
+                    />
+                    <span class="s-num">6035 8800 1234</span>
+                    <span class="s-pin"
+                      >PIN <b>••••</b
+                      ><svg viewBox="0 0 24 24">
+                        <path
+                          d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"
+                        />
+                        <circle cx="12" cy="12" r="3" /></svg
+                    ></span>
+                  </span>
+                  <span class="s-card">
+                    <span class="s-k">Solde</span>
+                    <span class="s-big">37,60 €<small>sur 50,00 €</small></span>
+                    <span class="s-bar"><i style="width: 75.2%"></i></span>
+                    <span class="s-meta"
+                      ><span class="s-ok">Actif</span>Expire le 31/03/2027</span
+                    >
+                    <span class="s-meta"
+                      >Payé 46,00 € · économie 4,00 € (8 %)</span
+                    >
+                  </span>
+                  <span class="s-actions"
+                    ><span class="s-btn is-primary">Utiliser</span
+                    ><span class="s-btn">Tout utiliser</span></span
+                  >
+                  <span class="s-h2">Historique</span>
+                  <span class="s-line"
+                    ><b class="s-badge v">V</b
+                    ><span>Coffret BD<small>02/12 · Valentin</small></span
+                    ><b>−12,40 €</b></span
+                  >
+                </span>
+              </span>
+            </button>
+            <figcaption>
+              <b>Bon d'achat</b> Solde, statut, historique.
+            </figcaption>
+          </figure>
+
+          <!-- Courses -->
+          <figure class="shot">
+            <button
+              class="phone"
+              type="button"
+              data-zoom
+              aria-label="Agrandir l'écran Courses"
+            >
+              <span class="screen">
+                <span class="s-status"
+                  ><span>18:02</span
+                  ><span class="s-sys"><i></i><i></i><b></b></span
+                ></span>
+                <span class="s-body">
+                  <span class="s-h1">Courses</span>
+                  <span class="s-chips"
+                    ><span class="s-chip is-on">Je suis à… E.Leclerc</span
+                    ><span class="s-chip">Tous les magasins</span></span
+                  >
+                  <span class="s-aisle">🧀 Crèmerie</span>
+                  <span class="s-item"
+                    ><i class="s-box"></i><span class="s-emo">🥛</span
+                    ><span
+                      >Lait demi-écrémé<small>6 · Lactel bio 1 L</small></span
+                    ><b class="s-badge m">M</b></span
+                  >
+                  <span class="s-item"
+                    ><i class="s-box"></i><span class="s-emo">🥚</span
+                    ><span>Œufs<small>12</small></span
+                    ><em class="s-urgent">Urgent</em
+                    ><b class="s-badge v">V</b></span
+                  >
+                  <span class="s-aisle">🥦 Fruits et légumes</span>
+                  <span class="s-item"
+                    ><i class="s-box"></i><span class="s-emo">🍌</span
+                    ><span>Bananes</span><b class="s-badge v">V</b></span
+                  >
+                  <span class="s-aisle">Souvent achetés</span>
+                  <span class="s-chips"
+                    ><span class="s-chip">🧈 Beurre</span
+                    ><span class="s-chip">☕ Café</span
+                    ><span class="s-chip">🍝 Pâtes</span></span
+                  >
+                  <span class="s-aisle">Dans le caddie · 2</span>
+                  <span class="s-item is-done"
+                    ><i class="s-box is-on"></i><span class="s-emo">🍎</span
+                    ><span>Pommes<small>1,5 kg</small></span
+                    ><b class="s-badge m">M</b></span
+                  >
+                  <span class="s-item is-done"
+                    ><i class="s-box is-on"></i><span class="s-emo">🥖</span
+                    ><span>Baguette</span><b class="s-badge v">V</b></span
+                  >
+                  <span class="s-btn is-primary">Terminer les courses</span>
+                </span>
+              </span>
+            </button>
+            <figcaption><b>Courses</b> Par rayon, avec le caddie.</figcaption>
+          </figure>
+
+          <!-- Achats -->
+          <figure class="shot">
+            <button
+              class="phone"
+              type="button"
+              data-zoom
+              aria-label="Agrandir l'écran Achats"
+            >
+              <span class="screen">
+                <span class="s-status"
+                  ><span>18:02</span
+                  ><span class="s-sys"><i></i><i></i><b></b></span
+                ></span>
+                <span class="s-body">
+                  <span class="s-h1">Achats</span>
+                  <span class="s-seg"
+                    ><span class="is-on">À acheter</span
+                    ><span>Idées</span></span
+                  >
+                  <span class="s-chips"
+                    ><span class="s-chip is-on">Tous</span
+                    ><span class="s-chip">Foyer</span
+                    ><span class="s-chip s-chip-lead"
+                      ><b class="s-badge v">V</b>Valentin</span
+                    ><span class="s-chip s-chip-lead"
+                      ><b class="s-badge m">M</b>Marine</span
+                    ></span
+                  >
+                  <span class="s-wish"
+                    ><span class="s-wish-h">Casque de vélo<b>49,99 €</b></span
+                    ><small
+                      >Décathlon · pour
+                      <i class="s-holder v">Valentin</i></small
+                    ><span class="s-tags"
+                      ><em class="s-warn">Bientôt · 12/12</em
+                      ><em class="s-neutral">Privé</em></span
+                    ></span
+                  >
+                  <span class="s-wish"
+                    ><span class="s-wish-h">Lampe de chevet<b>34,90 €</b></span
+                    ><small>IKEA · Boulanger · pour le foyer</small></span
+                  >
+                  <span class="s-wish"
+                    ><span class="s-wish-h"
+                      >Cadeau d'anniversaire de Paul<b>~ 30 €</b></span
+                    ><small>Cultura · pour Paul</small
+                    ><span class="s-tags"
+                      ><em class="s-danger">En retard</em></span
+                    ></span
+                  >
+                  <span class="s-wish"
+                    ><span class="s-wish-h">Gourde isotherme</span
+                    ><small
+                      >Lien enregistré · pour
+                      <i class="s-holder m">Marine</i></small
+                    ></span
+                  >
+                  <span class="s-aisle"
+                    >Achetés · 4 <span class="s-more">Afficher</span></span
+                  >
+                </span>
+              </span>
+            </button>
+            <figcaption><b>Achats</b> Envies, cadeaux, échéances.</figcaption>
+          </figure>
+
+          <!-- Import -->
+          <figure class="shot">
+            <button
+              class="phone"
+              type="button"
+              data-zoom
+              aria-label="Agrandir l'écran Revue de l'import"
+            >
+              <span class="screen">
+                <span class="s-status"
+                  ><span>18:02</span
+                  ><span class="s-sys"><i></i><i></i><b></b></span
+                ></span>
+                <span class="s-body">
+                  <span class="s-top"
+                    ><svg viewBox="0 0 24 24">
+                      <path d="M6 6l12 12M18 6 6 18" /></svg
+                    ><span class="s-title"
+                      >Revue de l’import<small
+                        >12 captures analysées</small
+                      ></span
+                    ></span
+                  >
+                  <span class="s-bar"><i style="width: 100%"></i></span>
+                  <span class="s-note"
+                    >Analyse sur le téléphone : les captures ne quittent pas
+                    l’appareil.</span
+                  >
+                  <span class="s-aisle">À regarder · 1</span>
+                  <span class="s-draft is-warn"
+                    ><span class="s-logo sm t5">S</span
+                    ><span
+                      >Sephora · bon<small
+                        >2 codes sur l’image : choisis lequel garder</small
+                      ></span
+                    ></span
+                  >
+                  <span class="s-aisle">Prêts · 9</span>
+                  <span class="s-draft"
+                    ><span class="s-logo sm t2">F</span
+                    ><span
+                      >Fnac · bon 50,00 €<small
+                        >QR · PIN détecté · expire le 31/03/2027</small
+                      ></span
+                    ><i class="s-check"></i
+                  ></span>
+                  <span class="s-draft"
+                    ><span class="s-logo sm t3">D</span
+                    ><span
+                      >Décathlon · carte<small
+                        >EAN-13 · titulaire Valentin</small
+                      ></span
+                    ><i class="s-check"></i
+                  ></span>
+                  <span class="s-draft"
+                    ><span class="s-logo sm t6">E</span
+                    ><span
+                      >E.Leclerc · carte<small
+                        >EAN-13 · titulaire Marine</small
+                      ></span
+                    ><i class="s-check"></i
+                  ></span>
+                  <span class="s-aisle">Déjà importés · 2</span>
+                  <span class="s-draft is-off"
+                    ><span class="s-logo sm t1">I</span
+                    ><span
+                      >IKEA · carte<small>Ignorée par défaut</small></span
+                    ></span
+                  >
+                  <span class="s-btn is-primary">Enregistrer 9 éléments</span>
+                </span>
+              </span>
+            </button>
+            <figcaption>
+              <b>Import</b> Captures lues sur le téléphone.
+            </figcaption>
+          </figure>
+
+          <!-- Foyer -->
+          <figure class="shot">
+            <button
+              class="phone"
+              type="button"
+              data-zoom
+              aria-label="Agrandir l'écran Foyer"
+            >
+              <span class="screen">
+                <span class="s-status"
+                  ><span>18:02</span
+                  ><span class="s-sys"><i></i><i></i><b></b></span
+                ></span>
+                <span class="s-body">
+                  <span class="s-h1">Foyer</span>
+                  <span class="s-card">
+                    <span class="s-member"
+                      ><b class="s-badge lg v">V</b
+                      ><span>Valentin<small>Toi</small></span></span
+                    >
+                    <span class="s-member"
+                      ><b class="s-badge lg m">M</b
+                      ><span>Marine<small>Membre</small></span></span
+                    >
+                  </span>
+                  <span class="s-h2">Inviter</span>
+                  <span class="s-card"
+                    ><span class="s-code-txt">K7Q2 M9XD</span
+                    ><span class="s-meta"
+                      >Valable 48 h · à envoyer à l’autre membre</span
+                    ><span class="s-btn">Copier le code</span></span
+                  >
+                  <span class="s-h2">Ce téléphone</span>
+                  <span class="s-k">Écran à l’ouverture de l’app</span>
+                  <span class="s-seg"
+                    ><span class="is-on">Courses</span><span>Cartes</span></span
+                  >
+                  <span class="s-h2">Synchronisation</span>
+                  <span class="s-card s-sync"
+                    ><i class="s-check"></i>Tout est à jour</span
+                  >
+                </span>
+              </span>
+            </button>
+            <figcaption>
+              <b>Foyer</b> Deux membres, un code d'invitation.
+            </figcaption>
+          </figure>
+
+          <!-- Courses en sombre -->
+          <figure class="shot">
+            <button
+              class="phone"
+              type="button"
+              data-zoom
+              aria-label="Agrandir l'écran Courses en thème sombre"
+            >
+              <span class="screen theme-dark">
+                <span class="s-status"
+                  ><span>22:47</span
+                  ><span class="s-sys"><i></i><i></i><b></b></span
+                ></span>
+                <span class="s-body">
+                  <span class="s-h1">Courses</span>
+                  <span class="s-chips"
+                    ><span class="s-chip is-on">Tous les magasins</span
+                    ><span class="s-chip">Je suis à…</span></span
+                  >
+                  <span class="s-aisle">🧴 Hygiène, beauté</span>
+                  <span class="s-item"
+                    ><i class="s-box"></i><span class="s-emo">🪥</span
+                    ><span>Dentifrice</span><b class="s-badge m">M</b></span
+                  >
+                  <span class="s-item"
+                    ><i class="s-box"></i><span class="s-emo">🧻</span
+                    ><span>Papier toilette<small>×2</small></span
+                    ><em class="s-urgent">Urgent</em
+                    ><b class="s-badge v">V</b></span
+                  >
+                  <span class="s-aisle">🧽 Entretien</span>
+                  <span class="s-item"
+                    ><i class="s-box"></i><span class="s-emo">🧺</span
+                    ><span>Lessive<small>Sans parfum</small></span
+                    ><b class="s-badge m">M</b></span
+                  >
+                  <span class="s-aisle">🍫 Épicerie sucrée</span>
+                  <span class="s-item"
+                    ><i class="s-box"></i><span class="s-emo">🍫</span
+                    ><span>Chocolat noir<small>×3 · 70 %</small></span
+                    ><b class="s-badge v">V</b></span
+                  >
+                  <span class="s-item is-pending"
+                    ><i class="s-box"></i><span class="s-emo">🍯</span
+                    ><span>Miel<small>En attente de synchro</small></span
+                    ><b class="s-badge m">M</b></span
+                  >
+                </span>
+              </span>
+            </button>
+            <figcaption>
+              <b>Thème sombre</b> Il suit celui du téléphone.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ================= VIE PRIVÉE ================= -->
+      <section class="section wrap privacy" id="vie-privee">
+        <header class="section-head">
+          <p class="kicker">04 — Vie privée</p>
+          <h2>Vos cartes restent entre vous deux.</h2>
+        </header>
+        <div class="privacy-grid">
+          <ul class="checklist reveal">
+            <li>Pas de pub, pas de traceur, pas de statistiques d'usage.</li>
+            <li>
+              Les captures et la caméra sont analysées sur le téléphone&nbsp;:
+              aucune image n'est envoyée pour la lecture.
+            </li>
+            <li>
+              Depuis l'app, les données d'un foyer ne sont accessibles qu'à ses
+              deux membres&nbsp;: c'est la base de données qui l'impose, pas
+              seulement l'écran.
+            </li>
+            <li>
+              Un article «&nbsp;Privé&nbsp;» de la liste d'achats n'est visible
+              que de son auteur.
+            </li>
+            <li>
+              Le PIN des bons est masqué à l'écran tant que tu ne l'as pas
+              demandé.
+            </li>
+          </ul>
+          <div class="privacy-note reveal">
+            <p class="kicker">Ce qui passe par le réseau</p>
+            <p>
+              La synchronisation du foyer, sur un serveur
+              <a href="https://supabase.com" rel="noopener">Supabase</a> hébergé
+              à Paris, avec la connexion Google. Et, seulement quand tu t'en
+              sers&nbsp;: la fiche d'un produit scanné (<a
+                href="https://world.openfoodfacts.org"
+                rel="noopener"
+                >Open Food Facts</a
+              >), la page d'un lien partagé, la dictée (reconnaissance vocale
+              d'Android), le logo d'une enseigne hors catalogue, et les photos
+              de secours que tu choisis de garder.
+            </p>
+            <p class="kicker">Et ce site&nbsp;?</p>
+            <p>
+              Aucun cookie. Il demande seulement à GitHub le numéro de la
+              dernière version.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TÉLÉCHARGER ================= -->
+      <section class="section wrap" id="telecharger">
+        <header class="section-head">
+          <p class="kicker">05 — Télécharger</p>
+          <h2>Gratuit, pour Android, depuis GitHub.</h2>
+          <p class="section-sub">
+            txWallet n'est pas sur le Play Store&nbsp;: l'APK signé est publié
+            sur
+            <a
+              href="https://github.com/txreplay/txwallet-releases/releases"
+              rel="noopener"
+              >github.com/txreplay/txwallet-releases</a
+            >.
+          </p>
+        </header>
+
+        <div class="download">
+          <div class="dl-card reveal">
+            <div class="dl-main">
+              <p class="dl-label">Dernière version</p>
+              <p class="dl-version">
+                <span data-latest="version">v1.2.0</span>
+              </p>
+              <p class="dl-meta">
+                <span data-latest="date">1 décembre 2026</span> ·
+                <span data-latest="size">36 Mo</span> · Android 7.0+
+              </p>
+              <a
+                class="btn btn-big"
+                href="https://github.com/txreplay/txwallet-releases/releases/download/v1.2.0/txwallet-1.2.0.apk"
+                data-latest="apk"
+              >
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                >
+                  <path
+                    d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span
+                  >Télécharger
+                  <span data-latest="file">txwallet-1.2.0.apk</span></span
+                >
+              </a>
+              <div class="sha">
+                <p class="dl-label">Empreinte SHA-256</p>
+                <div class="sha-row">
+                  <code data-latest="sha"
+                    >a96309f80bbefd584db1cc963634cfba830abd333cca273ec56ca71ce11e0524</code
+                  >
+                  <button class="copy" type="button" data-copy="sha">
+                    Copier
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="dl-qr">
+              <div class="qr-frame">
+                <img
+                  src="img/qr-releases.svg"
+                  width="180"
+                  height="180"
+                  alt="QR code vers la page de la dernière version sur GitHub"
+                />
+              </div>
+              <p>
+                Sur ordinateur&nbsp;? Scanne avec ton téléphone pour ouvrir la
+                dernière version.
+              </p>
+            </div>
+          </div>
+
+          <div class="needs reveal">
+            <h3>Il te faut</h3>
+            <ul>
+              <li>
+                <b>Un téléphone Android 7.0 ou plus récent</b>, processeur ARM
+                (presque tous les téléphones).
+              </li>
+              <li>
+                <b>Un compte Google</b> pour se connecter&nbsp;: c'est lui qui
+                relie ton téléphone au foyer.
+              </li>
+              <li>
+                <b>L'autre membre du foyer</b>, avec son propre compte, invité
+                par un code.
+              </li>
+            </ul>
+            <p class="needs-foot">Pas encore sur iPhone.</p>
+          </div>
+        </div>
+
+        <div class="install" id="installer">
+          <article class="install-col reveal">
+            <h3><span class="tag">A</span> Installation directe</h3>
+            <ol class="howto">
+              <li>
+                Sur le téléphone, touche <b>Télécharger</b> ci-dessus, ou ouvre
+                la
+                <a
+                  href="https://github.com/txreplay/txwallet-releases/releases/latest"
+                  rel="noopener"
+                  >page de la dernière version</a
+                >
+                et touche le fichier <code>.apk</code> dans <b>Assets</b>.
+              </li>
+              <li>
+                Ouvre le fichier téléchargé. Android demande d'autoriser les
+                installations depuis cette source (ton navigateur ou l'app
+                Fichiers)&nbsp;: <b>Paramètres → Autoriser</b>, puis reviens.
+              </li>
+              <li>
+                Play Protect peut signaler une
+                <i>application inconnue</i>&nbsp;: c'est attendu pour une app
+                hors Play Store. <b>Plus de détails → Installer quand même</b>.
+              </li>
+              <li>
+                Ouvre txWallet, connecte-toi avec Google, puis crée le foyer ou
+                rejoins-le avec le code reçu.
+              </li>
+            </ol>
+            <details class="verify">
+              <summary>Vérifier l'APK avant de l'installer</summary>
+              <p>
+                Compare l'empreinte du fichier téléchargé à celle affichée plus
+                haut&nbsp;:
+              </p>
+              <pre><code>shasum -a 256 <span data-latest="file">txwallet-1.2.0.apk</span></code></pre>
+              <p>
+                Sous Windows&nbsp;:
+                <code
+                  >certutil -hashfile
+                  <span data-latest="file">txwallet-1.2.0.apk</span>
+                  SHA256</code
+                >
+              </p>
+            </details>
+          </article>
+
+          <article class="install-col reveal">
+            <h3>
+              <span class="tag">B</span> Avec Obtainium
+              <small>— mises à jour automatiques</small>
+            </h3>
+            <ol class="howto">
+              <li>
+                Installe
+                <a
+                  href="https://github.com/ImranR98/Obtainium/releases/latest"
+                  rel="noopener"
+                  >Obtainium</a
+                >, un gestionnaire libre qui suit les apps publiées sur GitHub.
+              </li>
+              <li>
+                Dans Obtainium, touche <b>Ajouter une app</b> et colle
+                l'adresse&nbsp;:
+                <span class="copy-line">
+                  <code data-copy-src="repo"
+                    >https://github.com/txreplay/txwallet-releases</code
+                  >
+                  <button class="copy" type="button" data-copy="repo">
+                    Copier
+                  </button>
+                </span>
+              </li>
+              <li>Touche <b>Ajouter</b>, puis <b>Installer</b>.</li>
+              <li>
+                À chaque nouvelle version, Obtainium te prévient et l'installe
+                par-dessus.
+              </li>
+            </ol>
+            <p class="callout">
+              <b>Mettre à jour sans rien perdre&nbsp;:</b> installe la nouvelle
+              version <em>par-dessus</em>
+              l'ancienne. Les données du foyer sont synchronisées&nbsp;;
+              désinstaller n'efface que ce qui n'est pas encore parti, faute de
+              réseau.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= NOUVEAUTÉS ================= -->
+      <section class="section wrap" id="nouveautes">
+        <header class="section-head">
+          <p class="kicker">06 — Nouveautés</p>
+          <h2>Journal des versions.</h2>
+        </header>
+        <div class="changelog" data-changelog>
+          <noscript
+            ><p>
+              Le journal des versions s'affiche avec JavaScript. Il est aussi
+              sur
+              <a href="https://github.com/txreplay/txwallet-releases/releases"
+                >GitHub</a
+              >.
+            </p></noscript
+          >
+        </div>
+      </section>
+
+      <!-- ================= FAQ ================= -->
+      <section class="section wrap" id="faq">
+        <header class="section-head">
+          <p class="kicker">07 — Questions</p>
+          <h2>Questions fréquentes.</h2>
+        </header>
+        <div class="faq">
+          <details>
+            <summary>
+              Les caisses acceptent-elles un code affiché sur l'écran&nbsp;?
+            </summary>
+            <p>
+              Dans la grande majorité des magasins, oui. txWallet affiche le
+              code dans son format d'origine, sur fond blanc, pousse la
+              luminosité au maximum et garde l'écran allumé. Si une douchette
+              refuse, le numéro est écrit en grand juste dessous pour une saisie
+              à la main.
+            </p>
+          </details>
+          <details>
+            <summary>Pourquoi un compte Google&nbsp;?</summary>
+            <p>
+              Pour que tes cartes te suivent d'un téléphone à l'autre et pour
+              les partager avec l'autre membre du foyer. La connexion Google
+              évite un mot de passe de plus&nbsp;; txWallet ne lit ni tes
+              e-mails ni tes contacts.
+            </p>
+          </details>
+          <details>
+            <summary>Peut-on être plus de deux dans un foyer&nbsp;?</summary>
+            <p>
+              Non&nbsp;: un foyer txWallet réunit deux personnes, chacune avec
+              sa couleur. C'est ce qui permet les onglets par titulaire, les
+              initiales sur les courses et les articles privés.
+            </p>
+          </details>
+          <details>
+            <summary>Et sans réseau, au fond du magasin&nbsp;?</summary>
+            <p>
+              Tout reste consultable&nbsp;: cartes, bons, liste de courses. Ce
+              que tu modifies est gardé sur le téléphone, marqué «&nbsp;en
+              attente de synchro&nbsp;», et envoyé dans l'ordre au retour du
+              réseau. Si vous utilisez le même bon tous les deux hors-ligne,
+              rien n'est perdu&nbsp;: le bon est signalé «&nbsp;à
+              vérifier&nbsp;».
+            </p>
+          </details>
+          <details>
+            <summary>Une capture n'est pas reconnue, que faire&nbsp;?</summary>
+            <p>
+              Recadre la capture autour du code et réessaie, ou saisis la carte
+              à la main depuis le brouillon. Certaines apps empêchent les
+              captures de leurs écrans&nbsp;: dans ce cas, scanne la carte avec
+              la caméra, depuis l'autre téléphone ou la carte en plastique.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Pourquoi txWallet n'est-il pas sur le Play Store&nbsp;?
+            </summary>
+            <p>
+              C'est un projet indépendant, distribué directement en APK signé.
+              Chaque version est publiée sur GitHub avec son empreinte SHA-256,
+              que tu peux vérifier avant d'installer.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Play Protect m'affiche un avertissement, c'est normal&nbsp;?
+            </summary>
+            <p>
+              Oui. Android avertit pour toute application installée hors du Play
+              Store. Compare l'empreinte SHA-256 du fichier à celle publiée,
+              puis choisis <b>Installer quand même</b>.
+            </p>
+          </details>
+          <details>
+            <summary>Et sur iPhone&nbsp;?</summary>
+            <p>Pas pour l'instant&nbsp;: txWallet n'existe que sur Android.</p>
+          </details>
+          <details>
+            <summary>Combien ça coûte&nbsp;?</summary>
+            <p>Rien. Pas de pub, pas d'abonnement, pas d'achat intégré.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section class="section wrap" id="contact">
+        <header class="section-head">
+          <p class="kicker">08 — Contact</p>
+          <h2>Un souci, une idée&nbsp;?</h2>
+          <p class="section-sub">
+            Le formulaire prépare un ticket sur GitHub&nbsp;: tu le relis, puis
+            tu l'envoies depuis ton compte GitHub (gratuit).
+          </p>
+        </header>
+
+        <form class="contact reveal" data-issue-form novalidate>
+          <fieldset class="contact-kinds">
+            <legend class="dl-label">Type</legend>
+            <label
+              ><input type="radio" name="kind" value="bug" checked /><span
+                >Bug</span
+              ></label
+            >
+            <label
+              ><input type="radio" name="kind" value="import" /><span
+                >Capture mal lue</span
+              ></label
+            >
+            <label
+              ><input type="radio" name="kind" value="idee" /><span
+                >Idée</span
+              ></label
+            >
+            <label
+              ><input type="radio" name="kind" value="question" /><span
+                >Question</span
+              ></label
+            >
+          </fieldset>
+
+          <div class="field field-wide">
+            <label for="f-title">Résumé</label>
+            <input
+              id="f-title"
+              name="title"
+              type="text"
+              required
+              maxlength="120"
+              placeholder="Ex. : le solde d'un bon ne se met pas à jour"
+            />
+          </div>
+
+          <div class="field field-wide" data-only="import" hidden>
+            <label for="f-store">Enseigne et type de code</label>
+            <input
+              id="f-store"
+              name="store"
+              type="text"
+              maxlength="160"
+              placeholder="Ex. : bon Sephora, QR code, capture depuis l'app de l'enseigne"
+            />
+          </div>
+
+          <div class="field field-wide">
+            <label for="f-body">Description</label>
+            <textarea
+              id="f-body"
+              name="body"
+              rows="6"
+              required
+              maxlength="4000"
+              placeholder="Ce qui se passe, ce qui était attendu, comment le reproduire…"
+            ></textarea>
+          </div>
+
+          <div class="field" data-hide="idee">
+            <label for="f-version">Version de l'app</label>
+            <input
+              id="f-version"
+              name="version"
+              type="text"
+              maxlength="20"
+              data-latest-value
+            />
+          </div>
+
+          <div class="field" data-hide="idee">
+            <label for="f-device"
+              >Téléphone et Android <span class="opt">facultatif</span></label
+            >
+            <input
+              id="f-device"
+              name="device"
+              type="text"
+              maxlength="80"
+              placeholder="Ex. : Pixel 8, Android 15"
+            />
+          </div>
+
+          <div class="contact-foot field-wide">
+            <p class="contact-note">
+              Le ticket sera <b>public</b>&nbsp;: n'y mets <b>jamais</b> de
+              numéro de carte, de code de bon ni de PIN. Pour une capture mal
+              lue, masque les chiffres avant de la joindre sur GitHub.
+            </p>
+            <button class="btn" type="submit">
+              Préparer le ticket sur GitHub
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+              >
+                <path
+                  d="M7 17 17 7m0 0H9m8 0v8"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+          <p class="contact-error" role="alert" data-form-error hidden></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot-inner">
+        <div class="foot-brand">
+          <a class="brand" href="#"
+            ><img src="img/logo.svg" alt="" width="30" height="30" /><span
+              >txWallet</span
+            ></a
+          >
+          <p>
+            Le portefeuille partagé du foyer&nbsp;: cartes, bons, courses et
+            envies.
+          </p>
+        </div>
+        <nav class="foot-links" aria-label="Liens de pied de page">
+          <a href="#telecharger">Télécharger</a>
+          <a href="#nouveautes">Nouveautés</a>
+          <a href="#contact">Signaler un problème</a>
+          <a
+            href="https://github.com/txreplay/txwallet-releases/releases"
+            rel="noopener"
+            >Versions sur GitHub</a
+          >
+        </nav>
+        <p class="legal">
+          txWallet est un projet indépendant, non affilié aux enseignes citées
+          ni approuvé par elles. Les noms des enseignes sont des marques de
+          leurs détenteurs respectifs. Les écrans de ce site sont des maquettes
+          aux données inventées. Fiches produits&nbsp;:
+          <a href="https://world.openfoodfacts.org" rel="noopener"
+            >Open Food Facts</a
+          >.
+        </p>
+      </div>
+    </footer>
+
+    <dialog class="lightbox" aria-label="Écran agrandi">
+      <div class="lightbox-stage"></div>
+      <button type="button" class="lightbox-close" aria-label="Fermer">
+        ×
+      </button>
+    </dialog>
+
+    <script src="js/releases.js?v=1"></script>
+    <script src="js/main.js?v=1"></script>
+  </body>
+</html>
