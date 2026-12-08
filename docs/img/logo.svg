@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#2b231d"/><rect x="12" y="11" width="28" height="20" rx="4" fill="#7aa2ea" transform="rotate(-9 26 21)"/><rect x="24" y="12" width="28" height="20" rx="4" fill="#e58aae" transform="rotate(8 38 22)"/><path d="M9 28q23 9 46 0v17a9 9 0 0 1-9 9H18a9 9 0 0 1-9-9z" fill="#f6efe4"/><path d="M16 45h14" stroke="#2b231d" stroke-width="3" stroke-linecap="round" opacity=".35"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="left-card">
+      <path d="M40.45 25.96 L53.76 30.29 A4 4 0 0 1 56.33 35.33 L44.59 71.47 A4 4 0 0 1 39.55 74.04 L26.24 69.71 A4 4 0 0 1 23.67 64.67 L35.41 28.53 A4 4 0 0 1 40.45 25.96 Z"/>
+    </clipPath>
+  </defs>
+  <rect width="100" height="100" rx="22" fill="#f6efe4"/>
+  <path fill="#2e5fb8" d="M40.45 25.96 L53.76 30.29 A4 4 0 0 1 56.33 35.33 L44.59 71.47 A4 4 0 0 1 39.55 74.04 L26.24 69.71 A4 4 0 0 1 23.67 64.67 L35.41 28.53 A4 4 0 0 1 40.45 25.96 Z"/>
+  <path fill="#e58aae" d="M46.24 30.29 L59.55 25.96 A4 4 0 0 1 64.59 28.53 L76.33 64.67 A4 4 0 0 1 73.76 69.71 L60.45 74.04 A4 4 0 0 1 55.41 71.47 L43.67 35.33 A4 4 0 0 1 46.24 30.29 Z"/>
+  <path fill="#29337e" clip-path="url(#left-card)" d="M46.24 30.29 L59.55 25.96 A4 4 0 0 1 64.59 28.53 L76.33 64.67 A4 4 0 0 1 73.76 69.71 L60.45 74.04 A4 4 0 0 1 55.41 71.47 L43.67 35.33 A4 4 0 0 1 46.24 30.29 Z"/>
+  <path fill="#c8892e" d="M24 75 L76 75 A3 3 0 0 1 76 81 L24 81 A3 3 0 0 1 24 75 Z"/>
+</svg>
