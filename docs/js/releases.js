@@ -13,15 +13,30 @@ window.TXWALLET_RELEASES = {
   repo: "txreplay/txwallet-releases",
 
   fallback: {
-    version: "1.8.0",
-    date: "2026-12-08",
-    file: "txwallet-1.8.0.apk",
-    size: 37699394,
-    sha256: "96e374961ab6ec9345d733a4321e97138dafa154dbdfa584c0165799e5465879",
+    version: "1.9.0",
+    date: "2026-12-11",
+    file: "txwallet-1.9.0.apk",
+    size: 37700118,
+    sha256: "8dadfd8ad9d7d4a8f31248d045ad172b8a99d3e4c9509a72e9bd848444926651",
   },
 
   // kind : "new" (Nouveau), "better" (Amélioré), "fix" (Corrigé)
   changelog: [
+    {
+      version: "1.9.0",
+      date: "2026-12-11",
+      title: "Wero",
+      items: [
+        [
+          "new",
+          "Profil cadeaux : un numéro de mobile Wero, à côté des liens PayPal, Lydia et Revolut.",
+        ],
+        [
+          "new",
+          "Cadeau commun : le numéro Wero de qui organise s'affiche avec ta part, à copier dans ton app bancaire.",
+        ],
+      ],
+    },
     {
       version: "1.8.0",
       date: "2026-12-08",
