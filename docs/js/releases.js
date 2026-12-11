@@ -13,15 +13,144 @@ window.TXWALLET_RELEASES = {
   repo: "txreplay/txwallet-releases",
 
   fallback: {
-    version: "1.2.0",
-    date: "2026-12-01",
-    file: "txwallet-1.2.0.apk",
-    size: 37692717,
-    sha256: "a96309f80bbefd584db1cc963634cfba830abd333cca273ec56ca71ce11e0524",
+    version: "1.8.0",
+    date: "2026-12-08",
+    file: "txwallet-1.8.0.apk",
+    size: 37699394,
+    sha256: "96e374961ab6ec9345d733a4321e97138dafa154dbdfa584c0165799e5465879",
   },
 
   // kind : "new" (Nouveau), "better" (Amélioré), "fix" (Corrigé)
   changelog: [
+    {
+      version: "1.8.0",
+      date: "2026-12-08",
+      title: "Un nouveau logo",
+      items: [
+        [
+          "better",
+          "Le château de cartes devient le logo de txWallet : icône Android, version web et écran de démarrage.",
+        ],
+      ],
+    },
+    {
+      version: "1.7.0",
+      date: "2026-12-07",
+      title: "Invitations dans l'app",
+      items: [
+        [
+          "fix",
+          "Un lien d'invitation à un groupe de famille s'ouvre dans l'app Android plutôt que dans le navigateur.",
+        ],
+      ],
+    },
+    {
+      version: "1.6.0",
+      date: "2026-12-07",
+      title: "Cadeaux en famille",
+      items: [
+        [
+          "new",
+          "Onglet Cadeaux : chacun tient sa liste d'envies, avec priorité, liens, prix et une section « Mes goûts », visible par sa famille.",
+        ],
+        [
+          "new",
+          "Groupes de famille au-delà du foyer, rejoints par lien d'invitation ; un proche hors du foyer ne voit que l'onglet Cadeaux.",
+        ],
+        [
+          "new",
+          "« Je prends » : on réserve une envie pour Noël, un anniversaire ou une occasion libre, et le destinataire ne le découvre que le lendemain.",
+        ],
+        [
+          "new",
+          "Cadeau commun : participants avec ou sans compte, parts égales ou ajustées, suivi des remboursements et liens de paiement vers l'organisateur (PayPal, Lydia, Wero, Revolut).",
+        ],
+        [
+          "new",
+          "Idées pour quelqu'un d'autre, cachées à la personne concernée, et listes gérées pour un proche sans compte, transférables plus tard.",
+        ],
+        [
+          "new",
+          "Bon d'achat : recherche du magasin sur iGraal et Widilo depuis sa page.",
+        ],
+        [
+          "better",
+          "L'onglet Achats est remplacé par Cadeaux ; un lien partagé vers txWallet devient une nouvelle envie.",
+        ],
+      ],
+    },
+    {
+      version: "1.5.1",
+      date: "2026-12-07",
+      title: "Le bon moins cher",
+      items: [
+        [
+          "new",
+          "Depuis la page d'un magasin, recherche directe de ses bons sur iGraal et Widilo.",
+        ],
+      ],
+    },
+    {
+      version: "1.5.0",
+      date: "2026-12-07",
+      title: "Acheter ses bons",
+      items: [
+        [
+          "new",
+          "Une page réunit les plateformes de cashback et de cartes cadeaux à prix réduit (Joko, BoursoBank, Widilo, iGraal, Leeto, Pass Fnac Darty), à ouvrir dans leur app ou sur leur site.",
+        ],
+        [
+          "better",
+          "La luminosité ne monte plus qu'en affichant un code en plein écran.",
+        ],
+      ],
+    },
+    {
+      version: "1.4.1",
+      date: "2026-12-07",
+      title: "Publication de la version web",
+      items: [
+        [
+          "fix",
+          "La version web est de nouveau publiée en même temps que l'APK.",
+        ],
+      ],
+    },
+    {
+      version: "1.4.0",
+      date: "2026-12-07",
+      title: "txWallet sur le web",
+      items: [
+        [
+          "new",
+          "txWallet s'ouvre aussi dans un navigateur, sur iPhone comme sur ordinateur, et s'installe sur l'écran d'accueil.",
+        ],
+        [
+          "new",
+          "Cartes, bons, courses et foyer fonctionnent sur le web ; scan, import de captures et dictée restent sur Android.",
+        ],
+        ["new", "Connexion avec Google depuis le navigateur."],
+      ],
+    },
+    {
+      version: "1.3.0",
+      date: "2026-12-02",
+      title: "Ouvert à tous",
+      items: [
+        [
+          "new",
+          "Chacun peut créer son propre foyer et y inviter une personne.",
+        ],
+        [
+          "better",
+          "Le nombre d'essais d'un code d'invitation est limité par compte.",
+        ],
+        [
+          "fix",
+          "Les mises à jour en direct passent par un canal privé au foyer.",
+        ],
+      ],
+    },
     {
       version: "1.2.0",
       date: "2026-12-01",
