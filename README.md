@@ -1,7 +1,7 @@
 # txwallet-releases
 
 **txWallet** est une application Android qui réunit le portefeuille d'un foyer de deux personnes : cartes de
-fidélité, bons d'achat, liste de courses et liste d'achats. En caisse, la carte s'affiche dans son format
+fidélité, bons d'achat et liste de courses, plus des listes de cadeaux partagées avec toute la famille. En caisse, la carte s'affiche dans son format
 d'origine, en plein écran et luminosité au maximum ; le solde des bons se calcule à partir des utilisations.
 Tout se synchronise entre les deux téléphones et reste consultable sans réseau.
 
@@ -16,7 +16,8 @@ La dernière version est sur la page **[Releases](https://github.com/txreplay/tx
 dans la section *Assets* (`txwallet-x.y.z.apk`).
 
 - Android **7.0** minimum, processeur ARM (`arm64-v8a` ou `armeabi-v7a`) : presque tous les téléphones.
-- Connexion avec un compte Google. Gratuit, sans pub. Pas disponible sur iPhone.
+- Connexion avec un compte Google. Gratuit, sans pub.
+- Sur iPhone ou ordinateur : la version web, [txwallet.pages.dev](https://txwallet.pages.dev), sans scan ni import de captures.
 
 ## Installer
 
