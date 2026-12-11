@@ -2579,6 +2579,46 @@ pre {
   }
 }
 
+/* ---------- Règles de confidentialité ---------- */
+
+.policy {
+  max-width: 46rem;
+}
+.policy h1 {
+  font-size: clamp(2rem, 4.2vw, 3.2rem);
+  letter-spacing: -0.035em;
+}
+.policy h2 {
+  margin: 2.6rem 0 0.8rem;
+  font-size: 1.6rem;
+  letter-spacing: -0.02em;
+}
+.policy h3 {
+  margin: 1.6rem 0 0.5rem;
+  font-size: 1.15rem;
+}
+.policy p,
+.policy li {
+  color: var(--ink-2);
+  line-height: 1.65;
+}
+.policy p + p,
+.policy p + ul,
+.policy ul + p {
+  margin-top: 0.8rem;
+}
+.policy ul {
+  padding-left: 1.2rem;
+  list-style: disc;
+}
+.policy li + li {
+  margin-top: 0.35rem;
+}
+.policy a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 /* ---------- Écran agrandi ---------- */
 
 .lightbox {

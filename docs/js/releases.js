@@ -63,7 +63,7 @@ window.TXWALLET_RELEASES = {
         ],
         [
           "new",
-          "Cadeau commun : participants avec ou sans compte, parts égales ou ajustées, suivi des remboursements et liens de paiement vers l'organisateur (PayPal, Lydia, Wero, Revolut).",
+          "Cadeau commun : participants avec ou sans compte, parts égales ou ajustées, suivi des remboursements et liens de paiement vers l'organisateur (PayPal, Lydia, Revolut).",
         ],
         [
           "new",

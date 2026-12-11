@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Règles de confidentialité — txWallet</title>
+    <meta
+      name="description"
+      content="Les données que txWallet conserve, qui peut les voir, les services qui les traitent et comment les faire supprimer."
+    />
+    <meta
+      name="theme-color"
+      content="#f6efe4"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#1a1612"
+      media="(prefers-color-scheme: dark)"
+    />
+    <meta name="color-scheme" content="light dark" />
+    <link
+      rel="canonical"
+      href="https://txreplay.github.io/txwallet-releases/confidentialite.html"
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="fonts/bricolage-grotesque.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/inter.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/style.css?v=2" />
+  </head>
+  <body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+
+    <header class="top">
+      <nav class="nav wrap" aria-label="Navigation principale">
+        <a class="brand" href="./" aria-label="txWallet, retour à l'accueil">
+          <img src="img/logo.svg" alt="" width="30" height="30" />
+          <span>txWallet</span>
+        </a>
+        <a class="btn btn-small" href="./#telecharger">Télécharger</a>
+      </nav>
+    </header>
+
+    <main id="contenu" class="section wrap policy">
+      <header class="section-head">
+        <p class="kicker">Confidentialité</p>
+        <h1>Règles de confidentialité</h1>
+        <p class="section-sub">Dernière mise à jour&nbsp;: 11 décembre 2026.</p>
+      </header>
+
+      <p>
+        txWallet est un projet indépendant et non commercial&nbsp;: une app
+        Android et une version web pour ranger les cartes de fidélité, les bons
+        d'achat et la liste de courses d'un foyer, et partager des listes de
+        cadeaux en famille. Cette page dit quelles données l'app conserve, qui
+        peut les voir et comment les faire supprimer.
+      </p>
+
+      <h2>En bref</h2>
+      <ul>
+        <li>Pas de publicité, pas de traceur, pas de statistiques d'usage.</li>
+        <li>Aucune donnée n'est vendue ni cédée.</li>
+        <li>
+          Les données d'un foyer ne sont lisibles que par ses membres, et une
+          liste de cadeaux que par les groupes de famille où elle est
+          partagée&nbsp;: la base de données l'impose, pas seulement l'écran.
+        </li>
+        <li>
+          Les captures d'écran et les images de la caméra sont analysées sur le
+          téléphone&nbsp;; elles ne sont pas envoyées pour être lues.
+        </li>
+      </ul>
+
+      <h2>Les données conservées</h2>
+      <h3>Ton compte</h3>
+      <p>
+        La connexion se fait avec Google. Google transmet ton adresse e-mail,
+        ton nom et ta photo de profil, qui servent à t'identifier. txWallet ne
+        demande aucun autre accès à ton compte Google&nbsp;: ni e-mails, ni
+        contacts, ni fichiers.
+      </p>
+      <h3>Ton foyer</h3>
+      <ul>
+        <li>le prénom, l'initiale et la couleur de chaque membre&nbsp;;</li>
+        <li>
+          les cartes de fidélité&nbsp;: enseigne, numéro, code, PIN éventuel,
+          points, et les photos de secours que tu choisis d'ajouter&nbsp;;
+        </li>
+        <li>
+          les bons d'achat&nbsp;: montant, code, PIN, date d'expiration et
+          utilisations (qui, quand, combien)&nbsp;;
+        </li>
+        <li>la liste de courses et l'historique des passages en caisse.</li>
+      </ul>
+      <h3>Les cadeaux</h3>
+      <ul>
+        <li>
+          ton profil cadeaux&nbsp;: prénom, et si tu les ajoutes, ta date
+          d'anniversaire et tes liens de paiement (PayPal, Lydia,
+          Revolut)&nbsp;;
+        </li>
+        <li>
+          les groupes de famille, les listes d'envies, les goûts et les idées
+          ajoutées par les autres&nbsp;;
+        </li>
+        <li>
+          les réservations et les participations à un cadeau commun, y compris
+          le nom des participants sans compte et leur part.
+        </li>
+      </ul>
+      <p>
+        Une réservation reste invisible pour la personne qui reçoit le cadeau
+        jusqu'au lendemain de l'occasion choisie.
+      </p>
+      <h3>Sur ton appareil</h3>
+      <p>
+        Une copie des données de ton foyer et de tes listes reste sur ton
+        téléphone ou dans ton navigateur, pour fonctionner sans réseau.
+        Désinstaller l'app, ou effacer les données du site dans le navigateur,
+        supprime cette copie.
+      </p>
+
+      <h2>Les services qui traitent ces données</h2>
+      <ul>
+        <li>
+          <a href="https://supabase.com" rel="noopener">Supabase</a>&nbsp;: base
+          de données, connexion et photos, sur des serveurs situés à Paris.
+        </li>
+        <li>Google&nbsp;: la connexion à ton compte.</li>
+        <li>
+          Cloudflare&nbsp;: sert les fichiers de la version web. GitHub&nbsp;:
+          héberge ce site et les fichiers d'installation de l'app.
+        </li>
+      </ul>
+      <p>Et seulement quand tu t'en sers&nbsp;:</p>
+      <ul>
+        <li>
+          <a href="https://world.openfoodfacts.org" rel="noopener"
+            >Open Food Facts</a
+          >, pour la fiche d'un produit dont tu scannes le code-barres&nbsp;;
+        </li>
+        <li>le site d'un lien que tu partages vers l'app&nbsp;;</li>
+        <li>la reconnaissance vocale d'Android, pour la dictée&nbsp;;</li>
+        <li>
+          le service d'icônes de Google, pour le logo d'une enseigne absente du
+          catalogue&nbsp;;
+        </li>
+        <li>
+          les apps et sites de paiement ou de cashback que tu ouvres depuis
+          txWallet, selon leurs propres règles.
+        </li>
+      </ul>
+
+      <h2>Durée de conservation</h2>
+      <p>
+        Les données sont gardées tant que ton compte existe. À ta demande, ton
+        compte et les données qui ne concernent que toi sont supprimés dans un
+        délai d'un mois au plus. Les données partagées d'un foyer sont
+        supprimées avec le foyer.
+      </p>
+
+      <h2>Tes droits</h2>
+      <p>
+        Tu peux demander à consulter, corriger, exporter ou supprimer tes
+        données en écrivant à
+        <a href="mailto:txreplay@gmail.com">txreplay@gmail.com</a>. Si la
+        réponse ne te convient pas, tu peux adresser une réclamation à la
+        <a href="https://www.cnil.fr/fr/plaintes" rel="noopener">CNIL</a>.
+      </p>
+
+      <h2>Modifications</h2>
+      <p>
+        Si ces règles changent, cette page est mise à jour et sa date aussi.
+      </p>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot-inner">
+        <div class="foot-brand">
+          <a class="brand" href="./"
+            ><img src="img/logo.svg" alt="" width="30" height="30" /><span
+              >txWallet</span
+            ></a
+          >
+          <p>
+            Le portefeuille partagé du foyer&nbsp;: cartes, bons, courses et
+            cadeaux.
+          </p>
+        </div>
+        <nav class="foot-links" aria-label="Liens de pied de page">
+          <a href="./">Accueil</a>
+          <a href="./#telecharger">Télécharger</a>
+          <a href="./#contact">Signaler un problème</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
